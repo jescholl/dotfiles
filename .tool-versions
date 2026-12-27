@@ -10,4 +10,4 @@ tfsec 1.28.14
 golang 1.27.5
 kubectl 1.37.2
 argocd 3.6.7
-sops 3.9.3
+sops 3.13.3
