@@ -4,7 +4,7 @@ vault 1.21.4
 nomad 1.4.3
 terraform 1.17.3
 terragrunt 0.99.5
-ruby 3.4.13
+ruby 4.1.0
 pre-commit 3.8.0
 tfsec 1.28.14
 golang 1.27.5
